@@ -1,0 +1,36 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mestre do Futebol - Dicas e Conhecimentos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>⚽ Mestre do Futebol</h1>
+    <p>Dicas táticas, regras e teste de conhecimentos!</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>💡 Dica Tática do Dia</h2>
+      <p id="dica-texto">Clique no botão abaixo para receber uma dica para melhorar seu jogo!</p>
+      <button id="btn-dica">Gerar Dica</button>
+    </section>
+
+    <section class="card">
+      <h2>🧠 Teste seus Conhecimentos</h2>
+      <div id="quiz-container">
+        <p id="pergunta">Carregando pergunta...</p>
+        <div id="opcoes" class="opcoes-grid"></div>
+        <p id="resultado" class="resultado-texto"></p>
+      </div>
+      <button id="btn-proximo" style="display: none;">Próxima Pergunta</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
